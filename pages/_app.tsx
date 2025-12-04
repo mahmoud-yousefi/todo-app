@@ -1,5 +1,4 @@
-// pages/_app.tsx
-import '../styles/globals.css'; // Tailwind is already set up
+import '../styles/globals.css';
 import type { AppProps } from 'next/app';
 import { Provider } from 'react-redux';
 import { PersistGate } from 'redux-persist/integration/react';

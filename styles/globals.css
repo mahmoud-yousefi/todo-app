@@ -3,11 +3,21 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --primaryColor: #42a3fb;
+  --textColor: #92b9d5;
+  --textPrimaryColor: #a5a19f;
+  --secondaryColor: #feaf02;
+  --thirdColor: #50cd6e;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-textColor: var(--textColor);
+  --color-textPrimaryColor: var(--textPrimaryColor);
+  --color-primaryColor: var(--primaryColor);
+  --color-secondaryColor: var(--secondaryColor);
+  --color-thirdColor: var(--thirdColor);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -16,6 +26,11 @@
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+    --primaryColor: #42a3fb;
+    --textColor: #92b9d5;
+    --textPrimaryColor: #a5a19f;
+    --secondaryColor: #feaf02;
+    --thirdColor: #50cd6e;
   }
 }
 

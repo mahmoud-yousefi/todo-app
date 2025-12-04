@@ -1,11 +1,13 @@
-// reducers/index.ts
 import { combineReducers } from 'redux';
-import todosReducer from './todosReducer'; // We'll create this
+import todosReducer from './todosReducer';
 
-const rootReducer = combineReducers({
+const appReducer = combineReducers({
   todos: todosReducer,
 });
 
-export default rootReducer;
+const rootReducer = (state: RootState | undefined, action: any) => {
+  return appReducer(state, action);
+};
 
-export type RootState = ReturnType<typeof rootReducer>;
+export default rootReducer;
+export type RootState = ReturnType<typeof appReducer>;

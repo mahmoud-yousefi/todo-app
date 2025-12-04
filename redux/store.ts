@@ -1,16 +1,15 @@
-import { createStore, applyMiddleware, AnyAction } from "redux";
+import { createStore, applyMiddleware, AnyAction, Action } from "redux";
 import { persistStore, persistReducer } from "redux-persist";
 import storage from "redux-persist/lib/storage";
 import rootReducer, { RootState } from "../reducers";
 import { thunk, ThunkDispatch } from "redux-thunk";
-import { TodosAction } from "@/reducers/todosReducer";
 
 const persistConfig = {
   key: "root",
   storage,
 };
 
-const persistedReducer = persistReducer<RootState, TodosAction>(
+const persistedReducer = persistReducer<RootState, Action>(
   persistConfig,
   rootReducer
 );

@@ -32,12 +32,12 @@ export type TodosAction =
   | { type: "EDIT_TODO"; payload: Todo }
   | { type: "DELETE_TODO"; payload: number }
   | { type: "RESTORE_STATE"; payload: TodosState }
-  | { type: typeof REHYDRATE; payload: TodosState }
   | { type: typeof PERSIST }
   | { type: typeof REGISTER }
   | { type: typeof PURGE }
   | { type: typeof FLUSH }
   | { type: typeof PAUSE };
+
 
 const todosReducer: Reducer<TodosState, TodosAction> = (
   state = initialState,
@@ -84,8 +84,6 @@ const todosReducer: Reducer<TodosState, TodosAction> = (
       };
     case "RESTORE_STATE":
       return action.payload;
-    case REHYDRATE:
-      return action.payload || state;
     default:
       return state;
   }
